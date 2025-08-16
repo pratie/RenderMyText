@@ -1,0 +1,185 @@
+import type { Viewport } from 'next';
+
+import React from 'react';
+import { Card, CardBody } from '@heroui/card';
+import { Link } from '@heroui/link';
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+};
+
+const TermsAndConditions: React.FC = () => {
+  return (
+    <div className='flex flex-col min-h-screen'>
+      <main className='flex-grow container mx-auto px-6 py-16 max-w-4xl'>
+        <Card className='bg-content1/60 border border-default-100'>
+          <CardBody className='p-8'>
+            <h1 className='text-4xl font-bold mb-6 text-foreground'>
+              Terms and Conditions for RenderMyText
+            </h1>
+
+            <p className='mb-6 text-default-600 text-lg'>
+              By using RenderMyText, you agree to comply with and be bound by
+              the following terms and conditions. Please read these terms
+              carefully before using our platform.
+            </p>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              1. Acceptance of Terms
+            </h2>
+            <p className='mb-6 text-default-600'>
+              By accessing or using RenderMyText, you agree to be bound by these
+              Terms and Conditions and all applicable laws and regulations. If
+              you do not agree with any part of these terms, you may not use our
+              services.
+            </p>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              2. Use of the Platform
+            </h2>
+            <p className='mb-6 text-default-600'>
+              RenderMyText provides AI-powered text rendering services for
+              creating photorealistic text images in various contexts and styles.
+              Our service utilizes third-party AI models from{' '}
+              <Link
+                isExternal
+                showAnchorIcon
+                className='text-primary hover:text-primary/80'
+                href='https://fal.ai'
+              >
+                Fal.ai
+              </Link>
+              {' '}
+              and{' '}
+              <Link
+                isExternal
+                showAnchorIcon
+                className='text-primary hover:text-primary/80'
+                href='https://replicate.com'
+              >
+                Replicate
+              </Link>
+              . By using our service, you also agree to their respective terms
+              of service.
+            </p>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              3. User Responsibilities
+            </h2>
+            <p className='mb-4 text-default-600'>
+              When using RenderMyText, you agree to:
+            </p>
+            <ul className='list-disc pl-8 mb-6 text-default-600 space-y-2'>
+              <li>Only submit text content that you own or have the rights to use</li>
+              <li>
+                Not upload any content that is illegal, inappropriate, or
+                violates others&apos; rights
+              </li>
+              <li>
+                Not attempt to circumvent any technical limitations or security
+                measures
+              </li>
+              <li>
+                Not use the service for any illegal or unauthorized purpose
+              </li>
+              <li>
+                Only submit appropriate text content for rendering
+              </li>
+            </ul>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              4. Content Guidelines
+            </h2>
+            <p className='mb-4 text-default-600'>
+              Users must ensure that all submitted text content:
+            </p>
+            <ul className='list-disc pl-8 mb-6 text-default-600 space-y-2'>
+              <li>Is not pornographic or sexually explicit</li>
+              <li>Does not promote violence or hate speech</li>
+              <li>Does not infringe on any intellectual property rights</li>
+              <li>Is not intended to harass or bully others</li>
+              <li>Does not contain inappropriate or offensive language</li>
+            </ul>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              5. Generated Content and Ownership
+            </h2>
+            <p className='mb-6 text-default-600'>
+              By using our AI text rendering tools, you acknowledge that the
+              generated images are created based on your text input and our AI
+              models. You retain ownership of the generated renders for personal
+              and commercial use. We do not guarantee the uniqueness or
+              originality of generated content.
+            </p>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              6. Credit System and Purchases
+            </h2>
+            <p className='mb-4 text-default-600'>
+              RenderMyText operates on a credit-based system:
+            </p>
+            <ul className='list-disc pl-8 mb-6 text-default-600 space-y-2'>
+              <li>Each text render consumes 1 credit</li>
+              <li>
+                Credits are purchased through our Starter (20 renders for $12)
+                or Creator (40 renders for $20) packages
+              </li>
+              <li>All purchases are final and non-refundable</li>
+              <li>Credits do not expire</li>
+              <li>
+                Creator package users receive additional features including bulk
+                download capabilities
+              </li>
+            </ul>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              7. Limitation of Liability
+            </h2>
+            <p className='mb-6 text-default-600'>
+              We shall not be liable for any indirect, incidental, special,
+              consequential, or punitive damages resulting from your use of or
+              inability to use RenderMyText. The platform is provided on an
+              &quot;as-is&quot; basis, and we make no warranties regarding its
+              performance or results.
+            </p>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              8. Data and Privacy
+            </h2>
+            <p className='mb-6 text-default-600'>
+              Your submitted text and generated renders are processed securely
+              and are not shared with third parties for marketing purposes.
+              Please refer to our Privacy Policy for detailed information about
+              data handling.
+            </p>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              9. Changes to Terms
+            </h2>
+            <p className='mb-6 text-default-600'>
+              We reserve the right to modify these terms at any time. Your
+              continued use of RenderMyText after changes are posted constitutes
+              your acceptance of the modified terms.
+            </p>
+
+            <h2 className='text-2xl font-semibold mt-8 mb-4 text-foreground'>
+              10. Governing Law
+            </h2>
+            <p className='mb-6 text-default-600'>
+              These Terms and Conditions shall be governed by and construed in
+              accordance with the laws of the United States, without regard to
+              its conflict of law provisions.
+            </p>
+
+            <p className='mt-8 text-sm text-default-500 border-t border-default-200 pt-6'>
+              Last updated: August 2025
+            </p>
+          </CardBody>
+        </Card>
+      </main>
+    </div>
+  );
+};
+
+export default TermsAndConditions;
